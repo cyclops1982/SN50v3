@@ -45,6 +45,7 @@
   */
   
   /* Includes ------------------------------------------------------------------*/
+#include <stdint.h>
 #include "stdio.h"	
 #include "flash_eraseprogram.h"
 #include "timer.h"

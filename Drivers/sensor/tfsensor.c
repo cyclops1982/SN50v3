@@ -1,4 +1,5 @@
 #include "stdio.h"	
+#include <stdint.h>
 #include "tfsensor.h"
 #include "lora_config.h"
 #include "tremo_delay.h"
