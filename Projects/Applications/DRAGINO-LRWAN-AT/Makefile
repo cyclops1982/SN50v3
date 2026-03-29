@@ -37,7 +37,7 @@ $(PROJECT)_DEFINES := -DCONFIG_DEBUG_UART=UART0 -DREGION_EU868 -DCONFIG_LOG -DPR
 
 $(PROJECT)_LDFLAGS := -Wl,--gc-sections -Wl,--wrap=printf -Wl,--wrap=sprintf -Wl,--wrap=snprintf
 
-$(PROJECT)_LIBS := $(TREMO_SDK_PATH)/drivers/crypto/lib/libcrypto.a
+$(PROJECT)_LIBS := $(TREMO_SDK_PATH)/Drivers/crypto/lib/libcrypto.a
 
 $(PROJECT)_LINK_LD := cfg/gcc.ld
 
